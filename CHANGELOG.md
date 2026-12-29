@@ -1,4 +1,9 @@
 # Changelog
+## Unreleased
+- add `masterminds/html5` `2.15.1 as 2.12.0` to development `4.x`: Composer blocks 2.12.0 (security
+  advisories, fixed in 2.13.1), but `drupal/core-recommended` still requires `~2.12.0`.
+  Remove the alias once `drupal/core-recommended` allows a fixed version.
+
 ## 4.7.4
 - refresh `drupal/wisski` `4.x-dev` lock to `5ced2173` (pathbuilder import tags/cardinality,
   core settings schema, FakeTime tear-down, translated help HTML, PHPStan 2.3.7 API fixes)
