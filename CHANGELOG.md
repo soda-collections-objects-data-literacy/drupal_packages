@@ -1,7 +1,12 @@
 # Changelog
-## Unreleased
-- add `masterminds/html5` `2.15.1 as 2.12.0` to development `4.x`: Composer blocks 2.12.0 (security
-  advisories, fixed in 2.13.1), but `drupal/core-recommended` still requires `~2.12.0`.
+## 4.7.5
+- security: update Drupal core from 11.4.12 to 11.4.15 (SA-CORE-2026-017, -018, -019, -020)
+- update packages `drupal/core-composer-scaffold`, `drupal/core-project-message`,
+  `drupal/core-recipe-unpack` and `drupal/core-recommended` from ^11.4.12 to ^11.4.15
+- security: refresh the lock for `symfony/*` 7.4, `twig/*`, `guzzlehttp/*`, `egulias/email-validator`
+  and `composer/installers`; `drupal/wisski` stays at `5ced2173`
+- add `masterminds/html5` `2.15.1 as 2.12.0` (production and development `4.x`): Composer blocks 2.12.0
+  (security advisories, fixed in 2.13.1), but `drupal/core-recommended` still requires `~2.12.0`.
   Remove the alias once `drupal/core-recommended` allows a fixed version.
 
 ## 4.7.4
